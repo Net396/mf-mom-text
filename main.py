@@ -6,7 +6,8 @@ of her own thumb sent with love and question marks.
 """
 import os
 
-# Revised: the thumb photo is the detail everyone recognises.
+# Revised twice: the thumb photo is the detail everyone
+# recognises; caps lock throughout (90 chars).
 TEXT = (
     "HI DEAR. CALL ME. WHY IS EVERYTHING SHOUTING. I SENT YOU "
     "A PHOTO OF MY THUMB. LOVE, MOM???"
